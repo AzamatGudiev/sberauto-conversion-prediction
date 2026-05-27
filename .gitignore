@@ -1,0 +1,27 @@
+# Данные (слишком большие для GitHub)
+ga_hits.csv
+ga_hits.pkl
+ga_sessions.csv
+ga_sessions.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Системные
+.claude-flow/

@@ -1,0 +1,12 @@
+{
+  "baseline_roc_auc": 0.501204,
+  "lgbm_cv_roc_auc": 0.8805,
+  "lgbm_cv_std": 0.0008,
+  "lgbm_holdout_auc": 0.878511,
+  "n_sessions": 1732266,
+  "n_conversions": 42248,
+  "conversion_rate": 0.024389,
+  "n_features": 25,
+  "target_threshold": 0.65,
+  "elapsed_s": 1016.8
+}

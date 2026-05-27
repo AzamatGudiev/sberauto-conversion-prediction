@@ -1,0 +1,12 @@
+pandas>=1.5
+numpy>=1.23
+lightgbm>=3.3
+scikit-learn>=1.2
+shap>=0.42
+fastapi>=0.100
+uvicorn>=0.22
+joblib>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+pydantic>=2.0
+requests
